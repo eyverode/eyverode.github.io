@@ -34,6 +34,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Talktype | [`/p/talktype`](https://eyver.top/p/talktype/) |
 | Messier | [`/p/messier`](https://eyver.top/p/messier/) |
 | Clavero | [`/p/clavero`](https://eyver.top/p/clavero/) |
+| Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -57,6 +58,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Talktype](https://eyver.top/talktype/).** You speak and it’s already written: voice dictation for Windows, in Rust, that transcribes on your own computer. [Code](https://github.com/eyverode/talktype).
 - **[Messier](https://eyver.top/messier/).** Write it down and keep looking: a Chrome extension that copies the links of all your tabs, opens many at once and saves extensions as ZIP or CRX. [Code](https://github.com/eyverode/messier).
 - **[Clavero](https://eyver.top/clavero/).** Every key, in one hand: a Chrome extension that keeps passwords and six-digit codes encrypted on your computer, with no account and no paid plan. [Code](https://github.com/eyverode/clavero).
+- **[Serapeo](https://eyver.top/serapeo/).** Keep the original: a Chrome extension that finds the photo, video or document behind the copy a page shows, and saves it. [Code](https://github.com/eyverode/serapeo).
 
 ## Screenshots
 
