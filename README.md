@@ -32,6 +32,7 @@ The site is a single static page, with no build step or framework. Each project 
 | :-- | :-- |
 | Monad | [`/p/monad`](https://eyver.top/p/monad/) |
 | Talktype | [`/p/talktype`](https://eyver.top/p/talktype/) |
+| Messier | [`/p/messier`](https://eyver.top/p/messier/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -53,6 +54,7 @@ The site is a single static page, with no build step or framework. Each project 
 
 - **[Monad](https://monad.lat/).** Get your Sundays back: an app for strength and nutrition coaches to write each athlete's week, publish it and see every set come back with its effort and its video. The code is private.
 - **[Talktype](https://eyver.top/talktype/).** You speak and it’s already written: voice dictation for Windows, in Rust, that transcribes on your own computer. [Code](https://github.com/eyverode/talktype).
+- **[Messier](https://eyver.top/messier/).** Write it down and keep looking: a Chrome extension that copies the links of all your tabs, opens many at once and saves extensions as ZIP or CRX. [Code](https://github.com/eyverode/messier).
 
 ## Screenshots
 
