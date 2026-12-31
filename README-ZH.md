@@ -36,6 +36,7 @@
 | Clavero | [`/p/clavero`](https://eyver.top/p/clavero/) |
 | Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
 | Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
+| Percha | [`/p/percha`](https://eyver.top/p/percha/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -61,6 +62,7 @@
 - **[Clavero](https://eyver.top/clavero/)。** 所有钥匙，一手掌握：一个 Chrome 扩展程序，把密码和六位验证码加密保存在你的电脑里，无需账号，没有付费方案。[代码](https://github.com/eyverode/clavero)。
 - **[Serapeo](https://eyver.top/serapeo/)。** 留住原件：一个 Chrome 扩展程序，找到网页副本背后的照片、视频或文档并保存下来。[代码](https://github.com/eyverode/serapeo)。
 - **[Winkel](https://eyver.top/winkel/)。** 把角度打开：一个 Chrome 扩展程序，可调整当前标签页的速度和音量，最高 600%。[代码](https://github.com/eyverode/winkel)。
+- **[Percha](https://eyver.top/percha/)。** 先试风格，再剪第一刀：一根挂着 80 种视频剪辑风格的杆，全都在动。[代码](https://github.com/eyverode/percha)。
 
 ## 截图
 
