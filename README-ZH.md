@@ -38,6 +38,7 @@
 | Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Percha | [`/p/percha`](https://eyver.top/p/percha/) |
 | Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
+| Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -65,6 +66,7 @@
 - **[Winkel](https://eyver.top/winkel/)。** 把角度打开：一个 Chrome 扩展程序，可调整当前标签页的速度和音量，最高 600%。[代码](https://github.com/eyverode/winkel)。
 - **[Percha](https://eyver.top/percha/)。** 先试风格，再剪第一刀：一根挂着 80 种视频剪辑风格的杆，全都在动。[代码](https://github.com/eyverode/percha)。
 - **[Fasti](https://eyver.top/fasti/)。** 开放的日子：一个无需账号的预约页面，以及能根据一句日常的话完成预约的 MCP 服务器。[代码](https://github.com/eyverode/fasti)。
+- **[Azogue](https://eyver.top/azogue/)。** 汇聚一处，随时可用：一款 Windows 图库，找出各文件夹中的图片并批量转换，无需联网。[代码](https://github.com/eyverode/azogue)。
 
 ## 截图
 
