@@ -35,6 +35,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Messier | [`/p/messier`](https://eyver.top/p/messier/) |
 | Clavero | [`/p/clavero`](https://eyver.top/p/clavero/) |
 | Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
+| Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -59,6 +60,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Messier](https://eyver.top/messier/).** Apúntalo y sigue buscando: una extensión de Chrome que copia los enlaces de todas tus pestañas, abre muchos a la vez y guarda extensiones en ZIP o CRX. [Código](https://github.com/eyverode/messier).
 - **[Clavero](https://eyver.top/clavero/).** Todas las llaves, en una mano: una extensión de Chrome que guarda contraseñas y códigos de seis dígitos cifrados en tu computador, sin cuenta ni plan de pago. [Código](https://github.com/eyverode/clavero).
 - **[Serapeo](https://eyver.top/serapeo/).** Quédate con el original: una extensión de Chrome que encuentra la foto, el video o el documento que hay detrás de la copia que enseña la página, y lo guarda. [Código](https://github.com/eyverode/serapeo).
+- **[Winkel](https://eyver.top/winkel/).** Abre el ángulo: una extensión de Chrome que cambia la velocidad y el volumen de la pestaña en la que estás, hasta el 600 %. [Código](https://github.com/eyverode/winkel).
 
 ## Capturas
 
