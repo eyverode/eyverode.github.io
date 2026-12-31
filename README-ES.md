@@ -37,6 +37,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
 | Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Percha | [`/p/percha`](https://eyver.top/p/percha/) |
+| Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -63,6 +64,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Serapeo](https://eyver.top/serapeo/).** Quédate con el original: una extensión de Chrome que encuentra la foto, el video o el documento que hay detrás de la copia que enseña la página, y lo guarda. [Código](https://github.com/eyverode/serapeo).
 - **[Winkel](https://eyver.top/winkel/).** Abre el ángulo: una extensión de Chrome que cambia la velocidad y el volumen de la pestaña en la que estás, hasta el 600 %. [Código](https://github.com/eyverode/winkel).
 - **[Percha](https://eyver.top/percha/).** Pruébate el estilo antes del primer corte: una barra con 80 estilos de edición de video, todos en movimiento. [Código](https://github.com/eyverode/percha).
+- **[Fasti](https://eyver.top/fasti/).** Los días que sí: una página de reservas sin cuentas y un servidor MCP que reserva a partir de una frase normal. [Código](https://github.com/eyverode/fasti).
 
 ## Capturas
 

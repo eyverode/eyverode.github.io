@@ -37,6 +37,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
 | Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Percha | [`/p/percha`](https://eyver.top/p/percha/) |
+| Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -63,6 +64,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Serapeo](https://eyver.top/serapeo/).** Keep the original: a Chrome extension that finds the photo, video or document behind the copy a page shows, and saves it. [Code](https://github.com/eyverode/serapeo).
 - **[Winkel](https://eyver.top/winkel/).** Open the angle: a Chrome extension that sets the speed and the volume of the tab you are in, up to 600%. [Code](https://github.com/eyverode/winkel).
 - **[Percha](https://eyver.top/percha/).** Try a style on before the first cut: a rail with 80 video editing styles, all of them moving. [Code](https://github.com/eyverode/percha).
+- **[Fasti](https://eyver.top/fasti/).** The days you’re open: a booking page without accounts, and an MCP server that books from a plain sentence. [Code](https://github.com/eyverode/fasti).
 
 ## Screenshots
 
