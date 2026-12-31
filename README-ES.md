@@ -33,6 +33,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Monad | [`/p/monad`](https://eyver.top/p/monad/) |
 | Talktype | [`/p/talktype`](https://eyver.top/p/talktype/) |
 | Messier | [`/p/messier`](https://eyver.top/p/messier/) |
+| Clavero | [`/p/clavero`](https://eyver.top/p/clavero/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -55,6 +56,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Monad](https://monad.lat/).** Recupera tus domingos: una app para que los entrenadores de fuerza y nutrición escriban la semana de cada atleta, la publiquen y vean volver cada serie con su esfuerzo y su video. El código es privado.
 - **[Talktype](https://eyver.top/talktype/).** Hablas y ya está escrito: dictado por voz para Windows, en Rust, que transcribe en tu propio equipo. [Código](https://github.com/eyverode/talktype).
 - **[Messier](https://eyver.top/messier/).** Apúntalo y sigue buscando: una extensión de Chrome que copia los enlaces de todas tus pestañas, abre muchos a la vez y guarda extensiones en ZIP o CRX. [Código](https://github.com/eyverode/messier).
+- **[Clavero](https://eyver.top/clavero/).** Todas las llaves, en una mano: una extensión de Chrome que guarda contraseñas y códigos de seis dígitos cifrados en tu computador, sin cuenta ni plan de pago. [Código](https://github.com/eyverode/clavero).
 
 ## Capturas
 
