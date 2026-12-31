@@ -39,6 +39,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Percha | [`/p/percha`](https://eyver.top/p/percha/) |
 | Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
+| Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -67,6 +68,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Percha](https://eyver.top/percha/).** Try a style on before the first cut: a rail with 80 video editing styles, all of them moving. [Code](https://github.com/eyverode/percha).
 - **[Fasti](https://eyver.top/fasti/).** The days you’re open: a booking page without accounts, and an MCP server that books from a plain sentence. [Code](https://github.com/eyverode/fasti).
 - **[Azogue](https://eyver.top/azogue/).** Gathered and ready: a Windows gallery that finds the pictures in your folders and converts them in batches, offline. [Code](https://github.com/eyverode/azogue).
+- **[Fiel](https://eyver.top/fiel/).** When it adds up, it shows: a Windows app for the cash register, stock and invoices of a small shop, offline. [Code](https://github.com/eyverode/fiel).
 
 ## Screenshots
 
