@@ -31,6 +31,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Section | Route |
 | :-- | :-- |
 | Monad | [`/p/monad`](https://eyver.top/p/monad/) |
+| Talktype | [`/p/talktype`](https://eyver.top/p/talktype/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -51,6 +52,7 @@ The site is a single static page, with no build step or framework. Each project 
 ## Work
 
 - **[Monad](https://monad.lat/).** Get your Sundays back: an app for strength and nutrition coaches to write each athlete's week, publish it and see every set come back with its effort and its video. The code is private.
+- **[Talktype](https://eyver.top/talktype/).** You speak and it’s already written: voice dictation for Windows, in Rust, that transcribes on your own computer. [Code](https://github.com/eyverode/talktype).
 
 ## Screenshots
 
