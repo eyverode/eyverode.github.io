@@ -37,6 +37,7 @@
 | Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
 | Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Percha | [`/p/percha`](https://eyver.top/p/percha/) |
+| Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -63,6 +64,7 @@
 - **[Serapeo](https://eyver.top/serapeo/)。** 留住原件：一个 Chrome 扩展程序，找到网页副本背后的照片、视频或文档并保存下来。[代码](https://github.com/eyverode/serapeo)。
 - **[Winkel](https://eyver.top/winkel/)。** 把角度打开：一个 Chrome 扩展程序，可调整当前标签页的速度和音量，最高 600%。[代码](https://github.com/eyverode/winkel)。
 - **[Percha](https://eyver.top/percha/)。** 先试风格，再剪第一刀：一根挂着 80 种视频剪辑风格的杆，全都在动。[代码](https://github.com/eyverode/percha)。
+- **[Fasti](https://eyver.top/fasti/)。** 开放的日子：一个无需账号的预约页面，以及能根据一句日常的话完成预约的 MCP 服务器。[代码](https://github.com/eyverode/fasti)。
 
 ## 截图
 
