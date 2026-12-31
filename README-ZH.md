@@ -34,6 +34,7 @@
 | Talktype | [`/p/talktype`](https://eyver.top/p/talktype/) |
 | Messier | [`/p/messier`](https://eyver.top/p/messier/) |
 | Clavero | [`/p/clavero`](https://eyver.top/p/clavero/) |
+| Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -57,6 +58,7 @@
 - **[Talktype](https://eyver.top/talktype/)。** 话音刚落，文字已成：用 Rust 编写的 Windows 语音听写工具，在你自己的电脑上转写。[代码](https://github.com/eyverode/talktype)。
 - **[Messier](https://eyver.top/messier/)。** 记下来，继续找：一个 Chrome 扩展程序，可复制所有标签页的链接，一次打开许多链接，并把扩展程序保存为 ZIP 或 CRX。[代码](https://github.com/eyverode/messier)。
 - **[Clavero](https://eyver.top/clavero/)。** 所有钥匙，一手掌握：一个 Chrome 扩展程序，把密码和六位验证码加密保存在你的电脑里，无需账号，没有付费方案。[代码](https://github.com/eyverode/clavero)。
+- **[Serapeo](https://eyver.top/serapeo/)。** 留住原件：一个 Chrome 扩展程序，找到网页副本背后的照片、视频或文档并保存下来。[代码](https://github.com/eyverode/serapeo)。
 
 ## 截图
 
