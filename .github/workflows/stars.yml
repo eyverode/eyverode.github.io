@@ -1,0 +1,22 @@
+# Writes stars.json, the star count that the project pages of eyver.top show in their header.
+# They read it from this same domain, so visitors never send a request to anyone else.
+name: Stars
+on:
+  schedule: [{ cron: '17 6 * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh api 'users/eyverode/repos?per_page=100' --jq 'map(select(.fork | not) | {(.name): .stargazers_count}) | add' | jq -S . > stars.json
+          if git diff --quiet -- stars.json; then echo 'No change'; exit 0; fi
+          git config user.name eyverode
+          git config user.email '375444008+eyverode@users.noreply.github.com'
+          git commit -m 'Stars: new count' -- stars.json
+          git push
