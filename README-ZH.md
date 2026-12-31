@@ -31,6 +31,7 @@
 | 栏目 | 路径 |
 | :-- | :-- |
 | Monad | [`/p/monad`](https://eyver.top/p/monad/) |
+| Talktype | [`/p/talktype`](https://eyver.top/p/talktype/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -51,6 +52,7 @@
 ## 作品
 
 - **[Monad](https://monad.lat/)。** 把周日还给你：面向力量与营养教练的应用，写好每位运动员的一周计划并发布，每一组训练都会带着用力程度和视频返回。代码不公开。
+- **[Talktype](https://eyver.top/talktype/)。** 话音刚落，文字已成：用 Rust 编写的 Windows 语音听写工具，在你自己的电脑上转写。[代码](https://github.com/eyverode/talktype)。
 
 ## 截图
 
