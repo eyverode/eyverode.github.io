@@ -40,6 +40,7 @@
 | Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
+| Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -69,6 +70,7 @@
 - **[Fasti](https://eyver.top/fasti/)。** 开放的日子：一个无需账号的预约页面，以及能根据一句日常的话完成预约的 MCP 服务器。[代码](https://github.com/eyverode/fasti)。
 - **[Azogue](https://eyver.top/azogue/)。** 汇聚一处，随时可用：一款 Windows 图库，找出各文件夹中的图片并批量转换，无需联网。[代码](https://github.com/eyverode/azogue)。
 - **[Fiel](https://eyver.top/fiel/)。** 账平了，一眼可见：一款 Windows 应用，管理小店的收银、库存和发票，无需联网。[代码](https://github.com/eyverode/fiel)。
+- **[Hoysí](https://eyver.top/hoysi/)。** 给愿意赊账的小店用的收银台：客户赊账、无需截图即可核对转账、离线对账。[代码](https://github.com/eyverode/hoysi)。
 
 ## 截图
 
