@@ -40,6 +40,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
+| Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -69,6 +70,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Fasti](https://eyver.top/fasti/).** Los días que sí: una página de reservas sin cuentas y un servidor MCP que reserva a partir de una frase normal. [Código](https://github.com/eyverode/fasti).
 - **[Azogue](https://eyver.top/azogue/).** Todo se junta y sale listo: una galería para Windows que encuentra las imágenes de tus carpetas y las convierte por lotes, sin conexión. [Código](https://github.com/eyverode/azogue).
 - **[Fiel](https://eyver.top/fiel/).** Cuando cuadra, se nota: una app para Windows con la caja, el inventario y las facturas de un negocio pequeño, sin internet. [Código](https://github.com/eyverode/fiel).
+- **[Hoysí](https://eyver.top/hoysi/).** La caja de la tienda que sí fía: cuentas de clientes, transferencias comprobadas sin captura y una caja que cuadra, sin internet. [Código](https://github.com/eyverode/hoysi).
 
 ## Capturas
 

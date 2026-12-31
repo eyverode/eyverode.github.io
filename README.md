@@ -40,6 +40,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
 | Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
+| Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -69,6 +70,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Fasti](https://eyver.top/fasti/).** The days you’re open: a booking page without accounts, and an MCP server that books from a plain sentence. [Code](https://github.com/eyverode/fasti).
 - **[Azogue](https://eyver.top/azogue/).** Gathered and ready: a Windows gallery that finds the pictures in your folders and converts them in batches, offline. [Code](https://github.com/eyverode/azogue).
 - **[Fiel](https://eyver.top/fiel/).** When it adds up, it shows: a Windows app for the cash register, stock and invoices of a small shop, offline. [Code](https://github.com/eyverode/fiel).
+- **[Hoysí](https://eyver.top/hoysi/).** The till for shops that do give credit: customer tabs, transfers checked without a screenshot and a till that balances, offline. [Code](https://github.com/eyverode/hoysi).
 
 ## Screenshots
 
