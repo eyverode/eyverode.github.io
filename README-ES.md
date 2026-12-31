@@ -38,6 +38,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Percha | [`/p/percha`](https://eyver.top/p/percha/) |
 | Fasti | [`/p/fasti`](https://eyver.top/p/fasti/) |
+| Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -65,6 +66,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Winkel](https://eyver.top/winkel/).** Abre el ángulo: una extensión de Chrome que cambia la velocidad y el volumen de la pestaña en la que estás, hasta el 600 %. [Código](https://github.com/eyverode/winkel).
 - **[Percha](https://eyver.top/percha/).** Pruébate el estilo antes del primer corte: una barra con 80 estilos de edición de video, todos en movimiento. [Código](https://github.com/eyverode/percha).
 - **[Fasti](https://eyver.top/fasti/).** Los días que sí: una página de reservas sin cuentas y un servidor MCP que reserva a partir de una frase normal. [Código](https://github.com/eyverode/fasti).
+- **[Azogue](https://eyver.top/azogue/).** Todo se junta y sale listo: una galería para Windows que encuentra las imágenes de tus carpetas y las convierte por lotes, sin conexión. [Código](https://github.com/eyverode/azogue).
 
 ## Capturas
 
