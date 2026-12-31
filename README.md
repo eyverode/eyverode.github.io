@@ -35,6 +35,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Messier | [`/p/messier`](https://eyver.top/p/messier/) |
 | Clavero | [`/p/clavero`](https://eyver.top/p/clavero/) |
 | Serapeo | [`/p/serapeo`](https://eyver.top/p/serapeo/) |
+| Winkel | [`/p/winkel`](https://eyver.top/p/winkel/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -59,6 +60,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Messier](https://eyver.top/messier/).** Write it down and keep looking: a Chrome extension that copies the links of all your tabs, opens many at once and saves extensions as ZIP or CRX. [Code](https://github.com/eyverode/messier).
 - **[Clavero](https://eyver.top/clavero/).** Every key, in one hand: a Chrome extension that keeps passwords and six-digit codes encrypted on your computer, with no account and no paid plan. [Code](https://github.com/eyverode/clavero).
 - **[Serapeo](https://eyver.top/serapeo/).** Keep the original: a Chrome extension that finds the photo, video or document behind the copy a page shows, and saves it. [Code](https://github.com/eyverode/serapeo).
+- **[Winkel](https://eyver.top/winkel/).** Open the angle: a Chrome extension that sets the speed and the volume of the tab you are in, up to 600%. [Code](https://github.com/eyverode/winkel).
 
 ## Screenshots
 
