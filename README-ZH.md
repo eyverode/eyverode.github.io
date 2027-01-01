@@ -41,6 +41,7 @@
 | Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
 | Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
+| Dicho | [`/p/dicho`](https://eyver.top/p/dicho/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -71,6 +72,7 @@
 - **[Azogue](https://eyver.top/azogue/)。** 汇聚一处，随时可用：一款 Windows 图库，找出各文件夹中的图片并批量转换，无需联网。[代码](https://github.com/eyverode/azogue)。
 - **[Fiel](https://eyver.top/fiel/)。** 账平了，一眼可见：一款 Windows 应用，管理小店的收银、库存和发票，无需联网。[代码](https://github.com/eyverode/fiel)。
 - **[Hoysí](https://eyver.top/hoysi/)。** 给愿意赊账的小店用的收银台：客户赊账、无需截图即可核对转账、离线对账。[代码](https://github.com/eyverode/hoysi)。
+- **[Dicho](https://eyver.top/dicho/)。** 说到，做到：像聊天一样用的配音工作室，只重做你改的那一句，可用克隆的声音或你的 ElevenLabs 账户。[代码](https://github.com/eyverode/dicho)。
 
 ## 截图
 
