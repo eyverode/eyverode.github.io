@@ -42,6 +42,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
 | Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
 | Dicho | [`/p/dicho`](https://eyver.top/p/dicho/) |
+| Trasluz | [`/p/trasluz`](https://eyver.top/p/trasluz/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -73,6 +74,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Fiel](https://eyver.top/fiel/).** Cuando cuadra, se nota: una app para Windows con la caja, el inventario y las facturas de un negocio pequeño, sin internet. [Código](https://github.com/eyverode/fiel).
 - **[Hoysí](https://eyver.top/hoysi/).** La caja de la tienda que sí fía: cuentas de clientes, transferencias comprobadas sin captura y una caja que cuadra, sin internet. [Código](https://github.com/eyverode/hoysi).
 - **[Dicho](https://eyver.top/dicho/).** Dicho y hecho: un estudio de voz que funciona como un chat y rehace solo la frase que cambias, con tu voz clonada o tu cuenta de ElevenLabs. [Código](https://github.com/eyverode/dicho).
+- **[Trasluz](https://eyver.top/trasluz/).** Tu fondo se ve a través de todo: el aspecto de macOS en GNOME para Arch, Ubuntu y Debian, con una línea para instalarlo y otra para volver atrás. [Código](https://github.com/eyverode/trasluz).
 
 ## Capturas
 
