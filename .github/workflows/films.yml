@@ -1,0 +1,15 @@
+name: Films have sound
+on:
+  push:
+    paths: ['assets/**', 'test/**', '.github/workflows/films.yml']
+  pull_request:
+    paths: ['assets/**', 'test/**', '.github/workflows/films.yml']
+permissions:
+  contents: read
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 test/audio.py
