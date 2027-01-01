@@ -41,6 +41,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Azogue | [`/p/azogue`](https://eyver.top/p/azogue/) |
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
 | Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
+| Dicho | [`/p/dicho`](https://eyver.top/p/dicho/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -71,6 +72,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Azogue](https://eyver.top/azogue/).** Gathered and ready: a Windows gallery that finds the pictures in your folders and converts them in batches, offline. [Code](https://github.com/eyverode/azogue).
 - **[Fiel](https://eyver.top/fiel/).** When it adds up, it shows: a Windows app for the cash register, stock and invoices of a small shop, offline. [Code](https://github.com/eyverode/fiel).
 - **[Hoysí](https://eyver.top/hoysi/).** The till for shops that do give credit: customer tabs, transfers checked without a screenshot and a till that balances, offline. [Code](https://github.com/eyverode/hoysi).
+- **[Dicho](https://eyver.top/dicho/).** Said and done: a voice studio that works like a chat and redoes only the line you change, with your cloned voice or your ElevenLabs account. [Code](https://github.com/eyverode/dicho).
 
 ## Screenshots
 
