@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>eyver.top</title>
+<!-- README banners of eyver.top and of the eyverode profile (?who=profile), 1280×400: node marca/banner.mjs. Frame 0 is already the whole picture.
+     The films and their names are read from assets/work, so a new project only needs its line in WORK. -->
+<style>@font-face{font-family:Int;src:url(inter.woff2);font-weight:400 700}html,body{margin:0;background:transparent}canvas{display:block;width:1280px;height:400px}</style>
+<canvas width="1280" height="400"></canvas>
+<script>
+// One ink, one grey, one line, one blue. The portrait falls apart into big pixels and comes back as each piece of work.
+const WORK=[['monad','Monad'],['talktype','Talktype'],['fasti','Fasti'],['messier','Messier'],['clavero','Clavero'],['serapeo','Serapeo'],['winkel','Winkel'],['percha','Percha'],['azogue','Azogue'],['fiel','Fiel'],['hoysi','Hoysí']];
+const Q=new URLSearchParams(location.search),L=Q.get('lang')||'en',ME=Q.get('who')==='profile',W=1280,H=400,INK='#111111',GREY='#767676',LINE='#e6e6e6',BLUE='#1f1fff',c=document.querySelector('canvas'),g=c.getContext('2d');
+const HOLD=1.9,EACH=.86,N=WORK.length,DUR=window.DUR=Math.round((HOLD+EACH*N+.45)*20)/20;
+const TX={en:{i:ME?'Profile':'Index',h:ME?['Eyver Gomez,','software engineer.']:['Software engineer.','Frontend, AI and automation.'],p:ME?['I design and build digital products across','frontend, AI and automation.']:['Portfolio with my current work,','profile and contact.'],w:'Work'},
+  es:{i:ME?'Perfil':'Índice',h:ME?['Eyver Gomez,','ingeniero de software.']:['Ingeniero de software.','Frontend, IA y automatización.'],p:ME?['Diseño y construyo productos digitales:','frontend, IA y automatización.']:['Portafolio con mis trabajos recientes,','perfil y contacto.'],w:'Trabajo'},
+  zh:{i:ME?'简介':'索引',h:ME?['Eyver Gomez，','软件工程师。']:['软件工程师。','前端、AI 与自动化。'],p:ME?['设计并构建数字产品：','前端、AI 与自动化。']:['作品集：最新作品、','个人资料与联系方式。'],w:'作品'}}[L];
+const cl=x=>Math.max(0,Math.min(1,x)),u=(t,a,b)=>cl((t-a)/(b-a)),out=x=>1-(1-x)**4,io=x=>x<.5?8*x**4:1-(-2*x+2)**4/2,mix=(a,b,k)=>a+(b-a)*k;
+const img={},load=(k,s)=>new Promise((r,x)=>{const i=img[k]=new Image;i.onload=()=>r();i.onerror=x;i.src=s}),small=document.createElement('canvas'),q=small.getContext('2d');
+window.listo=Promise.all([load('me','logo/retrato.png'),...WORK.map(([k])=>load(k,`../assets/work/${k}/en/video.webp`)),document.fonts.load('600 40px Int'),document.fonts.load('500 20px Int')]).then(()=>{if(!document.fonts.check('600 40px Int'))throw Error('font')});
+const T=(s,x,y,size,w,col)=>{g.font=`${w} ${size}px Int,"Microsoft YaHei"`;g.letterSpacing=(L==='zh'&&/[^\x00-\xff]/.test(s)?0:-.02)*size+'px';g.fillStyle=col;g.fillText(s,x,y)};
+// one picture in squares of n pixels, cropped to fill the frame
+const pic=(k,x,y,w,h,n)=>{const i=img[k],r=Math.max(w/i.width,h/i.height),sw=w/r,sh=h/r,sx=(i.width-sw)/2,sy=(i.height-sh)/2;if(n<2){g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(i,sx,sy,sw,sh,x,y,w,h);return}
+  small.width=Math.max(1,Math.round(w/n));small.height=Math.max(1,Math.round(h/n));q.imageSmoothingEnabled=true;q.imageSmoothingQuality='high';q.drawImage(i,sx,sy,sw,sh,0,0,small.width,small.height);g.imageSmoothingEnabled=false;g.drawImage(small,x,y,w,h)};
+const STEPS=[1,6,14,26,40];                                     // it changes resolution in steps, never as a blur
+window.render=t=>{t%=DUR;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.clearRect(0,0,W,H);g.save();g.beginPath();g.roundRect(0,0,W,H,28);g.clip();g.fillStyle='#fff';g.fillRect(0,0,W,H);
+  const s=(t-HOLD)/EACH,at=s<0||s>=N?-1:Math.floor(s),f=at<0?0:(s-at)*EACH,X=40,Y=82,HH=236,wide=420;
+  // the frame opens from the square of the portrait to the 16:9 of a film, and closes again
+  const w=mix(HH,wide,out(u(t,HOLD-.1,HOLD+.3))*(1-io(u(t,DUR-.55,DUR-.15))));
+  const near=at<0?(t<HOLD?HOLD-t:Math.max(0,t-(HOLD+EACH*N))):Math.min(f,EACH-f),n=t<1?1:STEPS[Math.max(0,4-Math.floor(near/.055))];
+  pic(at<0?'me':WORK[at][0],X,Y,w,HH,t>DUR-.06?1:n);
+  T('EYVER GOMEZ',X,48,15,500,INK);T('© 2026',X,364,15,500,INK);
+  const tx=ME?520:520;T(TX.i,tx,48,15,500,INK);T('eyver.top',tx,364,15,500,BLUE);
+  TX.h.forEach((l,i)=>T(l,tx,122+i*40,34,600,INK));TX.p.forEach((l,i)=>T(l,tx,222+i*26,20,500,GREY));
+  // the list: the one on the screen is the blue one
+  const lx=1082,ly=70;WORK.forEach(([,name],i)=>{const y=ly+i*26.4,on=i===at,k=on?out(u(f,0,.16)):0;T(String(i+1).padStart(2,'0'),lx,y+13,15,500,on?BLUE:GREY);T(name,lx+34+k*7,y+13,15,on?600:500,on?BLUE:INK);g.fillStyle=LINE;g.fillRect(lx,y+20,158,1);if(on){g.fillStyle=BLUE;g.fillRect(lx,y+20,158*cl(f/EACH),1)}});
+  T(at<0?`${TX.w} 01–${N}`:`${TX.w} ${String(at+1).padStart(2,'0')}`,lx,48,15,500,at<0?INK:BLUE);
+  g.lineWidth=2;g.strokeStyle=LINE;g.beginPath();g.roundRect(1,1,W-2,H-2,27);g.stroke();g.restore()};
+</script>
