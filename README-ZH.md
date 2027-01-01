@@ -21,7 +21,7 @@
 </div>
 
 <p align="center">
-  <img src=".github/banner-zh.png" alt="Eyver Gomez" width="100%">
+  <img src=".github/banner-zh.webp" alt="Eyver Gomez" width="100%">
 </p>
 
 ## 简介
