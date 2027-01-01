@@ -42,6 +42,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Fiel | [`/p/fiel`](https://eyver.top/p/fiel/) |
 | Hoysí | [`/p/hoysi`](https://eyver.top/p/hoysi/) |
 | Dicho | [`/p/dicho`](https://eyver.top/p/dicho/) |
+| Trasluz | [`/p/trasluz`](https://eyver.top/p/trasluz/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -73,6 +74,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Fiel](https://eyver.top/fiel/).** When it adds up, it shows: a Windows app for the cash register, stock and invoices of a small shop, offline. [Code](https://github.com/eyverode/fiel).
 - **[Hoysí](https://eyver.top/hoysi/).** The till for shops that do give credit: customer tabs, transfers checked without a screenshot and a till that balances, offline. [Code](https://github.com/eyverode/hoysi).
 - **[Dicho](https://eyver.top/dicho/).** Said and done: a voice studio that works like a chat and redoes only the line you change, with your cloned voice or your ElevenLabs account. [Code](https://github.com/eyverode/dicho).
+- **[Trasluz](https://eyver.top/trasluz/).** Your wallpaper shows through everything: the look of macOS on GNOME for Arch, Ubuntu and Debian, with one line to install it and another to go back. [Code](https://github.com/eyverode/trasluz).
 
 ## Screenshots
 
